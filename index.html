@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160512"><title>For You, Bestie ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="starfield"></div><div class="petal-layer" id="petals"></div>
+<header class="top">
+  <div class="brand">♡ <span>FOR MY BESTIE</span></div>
+  <nav class="tabs" id="tabs">
+    <button class="tab active" data-go="0">⌂ <span>Home</span></button>
+    <button class="tab" data-go="1">♥ <span>About</span></button>
+    <button class="tab" data-go="2">▧ <span>Gallery</span></button>
+    <button class="tab" data-go="3">🎁 <span>Wishes</span></button>
+    <button class="tab" data-go="4">✦ <span>Surprise</span></button>
+    <button class="tab" data-go="5">✉ <span>Letter</span></button>
+    <button class="tab" data-go="6">♛ <span>Memories</span></button>
+    <button class="tab" data-go="7">♡ <span>Finale</span></button>
+  </nav>
+  <div class="top-tools"><button id="soundToggle" class="round" title="Sound">♫</button><button id="full" class="round" title="Fullscreen">⛶</button></div>
+</header>
+<aside class="music-card">
+  <div class="music-icon">♫</div><div class="music-info"><b id="songTitle">Birthday Song</b><small id="songArtist">Add your favourite track</small></div>
+  <label class="upload-song">＋ Change song<input id="songFile" type="file" accept="audio/*"></label>
+  <div class="music-controls"><button id="backSong">Ⅱ</button><button id="playSong">▶</button><button id="stopSong">■</button></div>
+  <div class="music-status" id="musicStatus">Choose a song to play</div>
+</aside>
+<main>
+<section class="page active" data-page="0">
+ <div class="hero-layout">
+  <div class="hero-copy"><div class="eyebrow">A LITTLE MAGIC, MADE JUST FOR YOU</div><h1>Your next chapter<br>starts <em>now.</em> <span class="heart-line">♡</span></h1>
+  <p>May this year surprise you in the loveliest ways. A little world of flowers, memories, wishes and love — made especially for you.</p>
+  <div class="hero-wish">✦ &nbsp; HAPPY BIRTHDAY, BEAUTIFUL SOUL &nbsp; ✦</div>
+  <button class="kitty-button" data-next="1"><span class="kitty"><span class="kitty-ear left"></span><span class="kitty-ear right"></span><span class="kitty-head"><i class="kitty-eye one"></i><i class="kitty-eye two"></i><i class="kitty-nose"></i><i class="kitty-mouth"></i><i class="blush one"></i><i class="blush two"></i></span><span class="kitty-paws"></span><span class="kitty-crown">♛</span></span><span class="kitty-text"><b>Unlock Your Next Surprise</b><small>meow meow… tap to open ♡</small></span><span class="btn-arrow">›</span></button>
+  <div class="signature">Made with endless love by <b>Faizan Khokhar</b></div></div>
+  <div class="hero-art"><div class="ornament">♡</div><div class="hero-photo photo-edit"><img data-photo="0" src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=1100&q=90" alt="Birthday celebration"><label class="change-pic">✧ Change picture<input type="file" accept="image/*" data-upload="0"></label></div><div class="floating-heart h1">♥</div><div class="floating-heart h2">♡</div><div class="rose rose-a">🌹</div><div class="rose rose-b">🌸</div></div>
+ </div>
+</section>
+<section class="page" data-page="1">
+ <div class="page-heading"><div class="eyebrow">01 / THE PERSON WE CELEBRATE</div><h2>Simply <em>one of a kind.</em></h2><p>Today is about your smile, your dreams and all the beautiful things that make you you.</p></div>
+ <div class="two-col"><div class="frame photo-edit"><img data-photo="1" src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=90" alt="Pink flowers"><label class="change-pic">✧ Change picture<input type="file" accept="image/*" data-upload="1"></label></div><div class="glass-panel"><div class="big-icon">💗</div><h3>A wish from the heart</h3><p>May your days be softer, your laughter louder, your dreams bigger and your heart always surrounded by people who cherish you.</p><div class="mini-stats"><span>♡ <b>Love</b></span><span>✦ <b>Joy</b></span><span>🌷 <b>Bloom</b></span></div><button class="glow-link" data-next="2">Open the gallery <b>→</b></button></div></div>
+</section>
+<section class="page" data-page="2">
+ <div class="page-heading"><div class="eyebrow">02 / YOUR PRETTY LITTLE GALLERY</div><h2>Moments made of <em>magic.</em></h2><p>Replace every picture with your own favourite memories. Each frame has its own change button.</p></div>
+ <div class="gallery-grid">
+  <div class="gallery-card photo-edit"><img data-photo="2" src="https://images.unsplash.com/photo-1530103862676-de8c9deacute?auto=format&fit=crop&w=900&q=90" alt="Balloons"><label class="change-pic">＋ Change picture<input type="file" accept="image/*" data-upload="2"></label><span>Little celebrations</span></div>
+  <div class="gallery-card photo-edit"><img data-photo="3" src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=90" alt="Party lights"><label class="change-pic">＋ Change picture<input type="file" accept="image/*" data-upload="3"></label><span>Golden memories</span></div>
+  <div class="gallery-card photo-edit"><img data-photo="4" src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=90" alt="Cake"><label class="change-pic">＋ Change picture<input type="file" accept="image/*" data-upload="4"></label><span>Sweetest moments</span></div>
+  <div class="gallery-card photo-edit"><img data-photo="5" src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=900&q=90" alt="Friends"><label class="change-pic">＋ Change picture<input type="file" accept="image/*" data-upload="5"></label><span>Forever kind of fun</span></div>
+ </div><div class="center"><button class="kitty-button small" data-next="3"><span class="kitty mini"><span class="kitty-ear left"></span><span class="kitty-ear right"></span><span class="kitty-head"><i class="kitty-eye one"></i><i class="kitty-eye two"></i><i class="kitty-nose"></i><i class="kitty-mouth"></i></span><span class="kitty-crown">♛</span></span><span class="kitty-text"><b>Unlock Your Wishes</b><small>there's more love ahead ♡</small></span><span class="btn-arrow">›</span></button></div>
+</section>
+<section class="page" data-page="3">
+ <div class="page-heading"><div class="eyebrow">03 / LITTLE GIFTS FOR YOUR HEART</div><h2>Wishes wrapped in <em>love.</em></h2><p>Tap a gift to reveal a birthday wish. Three tiny surprises, just for you.</p></div>
+ <div class="gift-grid">
+  <button class="gift-card" data-wish="May happiness find you in the smallest moments and stay for a lifetime."><span class="gift-emoji">🎁</span><b>Gift of happiness</b><small>Tap to unwrap</small></button>
+  <button class="gift-card" data-wish="May your biggest dreams become your most beautiful memories."><span class="gift-emoji">💝</span><b>Gift of dreams</b><small>Tap to unwrap</small></button>
+  <button class="gift-card" data-wish="May you always be surrounded by kindness, peace and people who truly care."><span class="gift-emoji">🌹</span><b>Gift of love</b><small>Tap to unwrap</small></button>
+ </div><div class="wish-reveal" id="wishReveal"><span>✧</span><p>Choose a gift above to open your wish.</p></div>
+ <div class="center"><button class="glow-link" data-next="4">Continue to your surprise →</button></div>
+</section>
+<section class="page" data-page="4">
+ <div class="page-heading"><div class="eyebrow">04 / A LITTLE SPARKLE FOR YOU</div><h2>Make a <em>beautiful wish.</em></h2><p>Close your eyes, make a wish, and press the magic button.</p></div>
+ <div class="surprise-stage"><div class="sparkle-orbit">✦　♡　✧　♥　✦</div><div class="magic-gift">🎀<div class="gift-box">🎁</div></div><div class="surprise-message" id="surpriseMessage">Your next beautiful moment is waiting…</div><button class="kitty-button" id="wishButton"><span class="kitty"><span class="kitty-ear left"></span><span class="kitty-ear right"></span><span class="kitty-head"><i class="kitty-eye one"></i><i class="kitty-eye two"></i><i class="kitty-nose"></i><i class="kitty-mouth"></i><i class="blush one"></i><i class="blush two"></i></span><span class="kitty-crown">♛</span></span><span class="kitty-text"><b>Tap for a little magic</b><small>make your wish come true ✧</small></span><span class="btn-arrow">›</span></button></div>
+</section>
+<section class="page" data-page="5">
+ <div class="page-heading"><div class="eyebrow">05 / A LETTER JUST FOR YOU</div><h2>From my heart, <em>to yours.</em></h2><p>A little note to remind you how special you are.</p></div>
+ <div class="letter-wrap"><div class="letter-flower">🌹</div><div class="letter-content"><div class="letter-top">MY DEAREST BESTIE ♡</div><p>Some people make life brighter just by being in it. You are one of those rare people. I hope this new chapter brings you peace in your heart, courage in your dreams and countless reasons to smile.</p><p>Never stop being your lovely, wonderful self. You deserve a world full of beautiful things — today and every day.</p><div class="letter-sign">With lots of love,<br><b>Faizan Khokhar</b> ♡</div></div></div>
+ <div class="center"><button class="glow-link" data-next="6">See more little memories →</button></div>
+</section>
+<section class="page" data-page="6">
+ <div class="page-heading"><div class="eyebrow">06 / KEEP THESE CLOSE</div><h2>Little reminders, <em>big love.</em></h2><p>Whenever you need a smile, come back to these words.</p></div>
+ <div class="memory-layout"><div class="memory-quote"><span>“</span><h3>You are a whole universe of lovely things.</h3><p>Keep shining. Keep blooming. Your story is still becoming something beautiful.</p><div>♡ &nbsp; ALWAYS REMEMBER &nbsp; ♡</div></div><div class="memory-photo photo-edit"><img data-photo="6" src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=1000&q=90" alt="Pink rose"><label class="change-pic">✧ Change picture<input type="file" accept="image/*" data-upload="6"></label></div></div>
+ <div class="center"><button class="glow-link" data-next="7">One last surprise →</button></div>
+</section>
+<section class="page" data-page="7">
+ <div class="finale"><div class="eyebrow">07 / LOVE YOUUU ♡</div><div class="final-crown">♛</div><h2>Happy Birthday,<br><em>my lovely bestie.</em></h2><p>May your life be full of pink skies, warm hugs, beautiful surprises and love that never runs out.</p><div class="final-photo photo-edit"><img data-photo="7" src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=90" alt="Flowers"><label class="change-pic">✧ Change picture<input type="file" accept="image/*" data-upload="7"></label></div><div class="final-sign">Forever cheering for you,<br><b>Faizan Khokhar</b></div><button class="kitty-button" id="replay"><span class="kitty"><span class="kitty-ear left"></span><span class="kitty-ear right"></span><span class="kitty-head"><i class="kitty-eye one"></i><i class="kitty-eye two"></i><i class="kitty-nose"></i><i class="kitty-mouth"></i></span><span class="kitty-crown">♛</span></span><span class="kitty-text"><b>Replay Your Surprises</b><small>one more time, meow ♡</small></span><span class="btn-arrow">↻</span></button></div>
+</section>
+</main>
+<footer><button id="prev" class="foot-btn">← Previous</button><div class="page-indicator"><b id="pageNo">01</b><span>/ 08</span><div class="progress"><i id="progress"></i></div></div><button id="next" class="foot-btn">Next surprise →</button></footer>
+<audio id="audio" loop></audio><script src="script.js"></script>
+</body></html>
